@@ -1,5 +1,7 @@
 # Blokbay Crypto Tickets and Revenue Split for Magento 2 (2.4.6 to 2.4.9)
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 Sell event tickets in crypto and split each payment automatically between the organizer, the venue and other partners: up to 7 wallets per payment, including the main one. Every wallet receives its share in the same blockchain transaction, the moment the buyer pays; Blokbay never holds the funds, no documents are needed and the fee is a fixed 1% per payment, withheld from every wallet in proportion.
