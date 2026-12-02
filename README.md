@@ -22,6 +22,16 @@ Composer: `composer require blokbay/module-crypto-tickets`, or copy this folder 
 - The webhook of the payment module invoices the order only if the paid wallets and amounts are exactly those of the plan.
 - Reports > Sales > **Crypto tickets and revenue split**: by event, tickets sold, orders, revenue and the part of each wallet, paid on payment or to pay yourself.
 
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+Test mode does not cover orders split between several wallets: those are always real payments. To try the split itself, make a small real order.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
+
 ## Changelog
 - 1.1.0: Blokbay account status (keys, wallet, payment notifications, last payment) at the top of the settings, with a link to the "Crypto (Blokbay)" payment method where "Connect with Blokbay" (or the wallet-only start) is done once for the whole store; requires the Blokbay payment module 1.3.
 - 1.0.0: first version.
