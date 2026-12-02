@@ -1,4 +1,4 @@
-# Blokbay Crypto Tickets and Revenue Split for Magento 2 (2.4.6 to 2.4.9)
+# Blokbay Crypto Tickets – Decentralized USDT & USDC Payments for Magento 2
 
 > **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
 
