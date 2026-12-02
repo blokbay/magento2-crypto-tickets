@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.",此模块使用支付方式“Crypto (Blokbay)”的 Blokbay 连接：请在那里连接或重新连接您的账户，一次即可适用于所有模块。
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",请在支付方式“Crypto (Blokbay)”中连接您的 Blokbay 账户（一键完成）：此模块使用其密钥。
+Open the Blokbay payment settings,打开 Blokbay 支付设置
 Crypto tickets and revenue split,加密货币门票与收入分成
 Crypto ticket split: %1,加密货币门票分成：%1
 the wallet is not an EVM address (0x followed by 40 characters).,钱包不是 EVM 地址（0x 后跟 40 个字符）。
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,某个钱包被该币种的发行�
 the split was refused by Blokbay,Blokbay 拒绝了分账
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself",接受：全额付至主钱包，需自行支付的部分列在订单中
 Hide crypto payment for that cart,对该购物车隐藏加密货币支付
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay 不接受已保存的私密密钥（已被替换或输入有误）：无法创建付款。
+Connect again,重新连接
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",暂时无法连接 Blokbay，因此无法显示状态。请一分钟后刷新此页面。
+Connected: the API keys are valid.,已连接：API 密钥有效。
+Wallet set: your customers can pay with %s.,钱包已设置：你的客户可以使用 %s 付款。
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,尚未设置钱包地址：在你添加收款地址之前，客户无法付款。
+Add your wallet,添加你的钱包
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",付款通知尚未设置：Blokbay 不知道此网站的地址，因此只有客户返回时才会确认付款。
+"Payment notifications go to another site (%s), not to this site.",付款通知发送到了另一个网站（%s），而不是本网站。
+Payment notifications work: last event received on %s.,付款通知正常：最近一次事件接收于 %s。
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,此网站尚未收到任何付款通知。请从 Blokbay 控制面板发送测试事件，然后刷新此页面。
+Send a test event,发送测试事件
+Last payment received: %1$s %2$s on %3$s.,最近收到的付款：%1$s %2$s，%3$s。
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,尚未收到付款。请做一笔 1 USD 的真实测试付款，看着它到达你的钱包。
+Status,状态
+Make a 1 USD test payment,做一笔 1 USD 的测试付款
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets：此订单未自动分账（%1）。款项全额进入你的 Blokbay 账户钱包；请自行支付以下份额：%2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets：该付款与此订单不符（金额或钱包）。请在你的 Blokbay 账户中核对；订单未作更改。
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets：已在同一笔交易中支付份额给：%1

@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys."
+Open the Blokbay payment settings,Open the Blokbay payment settings
 Crypto tickets and revenue split,Crypto tickets and revenue split
 Crypto ticket split: %1,Crypto ticket split: %1
 the wallet is not an EVM address (0x followed by 40 characters).,the wallet is not an EVM address (0x followed by 40 characters).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,a wallet is blocked by the issuer 
 the split was refused by Blokbay,the split was refused by Blokbay
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself"
 Hide crypto payment for that cart,Hide crypto payment for that cart
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.
+Connect again,Connect again
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+Connected: the API keys are valid.,Connected: the API keys are valid.
+Wallet set: your customers can pay with %s.,Wallet set: your customers can pay with %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,No wallet address yet: customers cannot pay until you add the address where you want to be paid.
+Add your wallet,Add your wallet
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+"Payment notifications go to another site (%s), not to this site.","Payment notifications go to another site (%s), not to this site."
+Payment notifications work: last event received on %s.,Payment notifications work: last event received on %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.
+Send a test event,Send a test event
+Last payment received: %1$s %2$s on %3$s.,Last payment received: %1$s %2$s on %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.
+Status,Status
+Make a 1 USD test payment,Make a 1 USD test payment
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: shares paid in the same transaction to: %1

@@ -18,6 +18,9 @@
             <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1">
                 <label>Revenue split</label>
                 <comment>Set the shares of each ticket or event in the "Blokbay Crypto Ticket Split" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the "Crypto (Blokbay)" payment method.</comment>
+                <field id="connect" type="label" sortOrder="0" showInDefault="1">
+                    <frontend_model>Blokbay\Tickets\Block\Adminhtml\System\Config\ConnectStatus</frontend_model>
+                </field>
                 <field id="active" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1">
                     <label>Enabled</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>

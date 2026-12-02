@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Mô-đun này dùng kết nối Blokbay của phương thức thanh toán ""Crypto (Blokbay)"": hãy kết nối hoặc kết nối lại tài khoản ở đó, một lần cho tất cả."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Hãy kết nối tài khoản Blokbay trong phương thức thanh toán ""Crypto (Blokbay)"" (một cú nhấp): mô-đun này dùng khóa của nó."
+Open the Blokbay payment settings,Mở cài đặt thanh toán Blokbay
 Crypto tickets and revenue split,Vé bằng tiền mã hóa và chia doanh thu
 Crypto ticket split: %1,Chia doanh thu vé tiền mã hóa: %1
 the wallet is not an EVM address (0x followed by 40 characters).,ví không phải địa chỉ EVM (0x theo sau là 40 ký tự).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,một ví bị tổ chức phát h
 the split was refused by Blokbay,Blokbay đã từ chối việc chia
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Chấp nhận: thanh toán toàn bộ vào ví chính, các phần tự trả được liệt kê trên đơn hàng"
 Hide crypto payment for that cart,Ẩn thanh toán tiền mã hóa cho giỏ hàng đó
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay không chấp nhận khóa bí mật đã lưu (khóa đã bị thay hoặc nhập sai): không thể tạo thanh toán.
+Connect again,Kết nối lại
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",Hiện không thể liên lạc với Blokbay nên không hiển thị được trạng thái. Hãy tải lại trang này sau một phút.
+Connected: the API keys are valid.,Đã kết nối: các khóa API hợp lệ.
+Wallet set: your customers can pay with %s.,Đã thiết lập ví: khách hàng của bạn có thể thanh toán bằng %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Chưa có địa chỉ ví: khách hàng không thể thanh toán cho đến khi bạn thêm địa chỉ nhận tiền.
+Add your wallet,Thêm ví của bạn
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Thông báo thanh toán chưa được thiết lập: Blokbay không biết địa chỉ của trang web này, nên thanh toán chỉ được xác nhận khi khách hàng quay lại."
+"Payment notifications go to another site (%s), not to this site.","Thông báo thanh toán được gửi tới một trang web khác (%s), không phải trang này."
+Payment notifications work: last event received on %s.,Thông báo thanh toán hoạt động: sự kiện gần nhất nhận lúc %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Chưa có thông báo thanh toán nào tới trang web này. Hãy gửi một sự kiện thử từ bảng điều khiển Blokbay rồi tải lại trang này.
+Send a test event,Gửi sự kiện thử
+Last payment received: %1$s %2$s on %3$s.,Khoản thanh toán gần nhất đã nhận: %1$s %2$s vào %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Chưa nhận được khoản thanh toán nào. Hãy thực hiện một khoản thanh toán thử thật 1 USD và xem nó về ví của bạn.
+Status,Trạng thái
+Make a 1 USD test payment,Thực hiện thanh toán thử 1 USD
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: đơn hàng này không được chia tự động (%1). Toàn bộ khoản thanh toán vào ví tài khoản Blokbay của bạn; hãy tự trả các phần sau: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: khoản thanh toán không khớp với đơn hàng này (số tiền hoặc ví). Hãy kiểm tra trong tài khoản Blokbay; đơn hàng không bị thay đổi.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: các phần đã được trả trong cùng giao dịch cho: %1

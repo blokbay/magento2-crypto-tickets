@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Este módulo usa la conexión con Blokbay del método de pago «Crypto (Blokbay)»: conecta o vuelve a conectar tu cuenta allí, una vez para todos."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",Conecta tu cuenta de Blokbay en el método de pago «Crypto (Blokbay)» (un clic): este módulo usa sus claves.
+Open the Blokbay payment settings,Abrir los ajustes de pago de Blokbay
 Crypto tickets and revenue split,Entradas en cripto y reparto de ingresos
 Crypto ticket split: %1,Reparto de entradas en cripto: %1
 the wallet is not an EVM address (0x followed by 40 characters).,la wallet no es una dirección EVM (0x seguido de 40 caracteres).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,una wallet está bloqueada por el 
 the split was refused by Blokbay,Blokbay ha rechazado el reparto
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Aceptarlo: pago completo a la wallet principal, las partes que pagas tú figuran en el pedido"
 Hide crypto payment for that cart,Ocultar el pago en cripto para ese carrito
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay no acepta la clave secreta guardada (se reemplazó o está mal escrita): no se pueden crear pagos.
+Connect again,Conectar de nuevo
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","No se puede contactar con Blokbay en este momento, así que no se puede mostrar el estado. Recarga esta página en un minuto."
+Connected: the API keys are valid.,Conectado: las claves API son válidas.
+Wallet set: your customers can pay with %s.,Wallet configurada: tus clientes pueden pagar con %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Aún no hay dirección de wallet: los clientes no pueden pagar hasta que añadas la dirección donde quieres cobrar.
+Add your wallet,Añadir tu wallet
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Los avisos de pago no están configurados: Blokbay no conoce la dirección de este sitio, así que los pagos solo se confirman cuando el cliente vuelve."
+"Payment notifications go to another site (%s), not to this site.","Los avisos de pago van a otro sitio (%s), no a este."
+Payment notifications work: last event received on %s.,Los avisos de pago funcionan: último evento recibido el %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Todavía no ha llegado ningún aviso de pago a este sitio. Envía un evento de prueba desde tu panel de Blokbay y recarga esta página.
+Send a test event,Enviar un evento de prueba
+Last payment received: %1$s %2$s on %3$s.,Último pago recibido: %1$s %2$s el %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Aún no se ha recibido ningún pago. Haz un pago de prueba real de 1 USD y míralo llegar a tu wallet.
+Status,Estado
+Make a 1 USD test payment,Hacer un pago de prueba de 1 USD
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: este pedido no se reparte automáticamente (%1). El pago va íntegro a la wallet de tu cuenta Blokbay; paga tú estas partes: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: el pago no corresponde a este pedido (importe o wallets). Revísalo en tu cuenta Blokbay; el pedido no se ha modificado.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: cuotas pagadas en la misma transacción a: %1

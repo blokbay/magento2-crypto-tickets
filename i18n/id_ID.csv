@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Modul ini memakai koneksi Blokbay dari metode pembayaran ""Crypto (Blokbay)"": hubungkan atau hubungkan ulang akun Anda di sana, sekali untuk semua."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Hubungkan akun Blokbay Anda di metode pembayaran ""Crypto (Blokbay)"" (satu klik): modul ini memakai kuncinya."
+Open the Blokbay payment settings,Buka pengaturan pembayaran Blokbay
 Crypto tickets and revenue split,Tiket kripto dan pembagian pendapatan
 Crypto ticket split: %1,Pembagian tiket kripto: %1
 the wallet is not an EVM address (0x followed by 40 characters).,wallet bukan alamat EVM (0x diikuti 40 karakter).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,sebuah wallet diblokir oleh penerb
 the split was refused by Blokbay,pembagian ditolak oleh Blokbay
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Terima: pembayaran penuh ke wallet utama, bagian yang dibayar sendiri dicantumkan di pesanan"
 Hide crypto payment for that cart,Sembunyikan pembayaran kripto untuk keranjang itu
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay tidak menerima kunci rahasia yang tersimpan (sudah diganti atau salah ketik): pembayaran tidak bisa dibuat.
+Connect again,Hubungkan lagi
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Blokbay tidak dapat dihubungi saat ini, jadi status tidak bisa ditampilkan. Muat ulang halaman ini dalam satu menit."
+Connected: the API keys are valid.,Terhubung: kunci API valid.
+Wallet set: your customers can pay with %s.,Wallet sudah diatur: pelangganmu bisa membayar dengan %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Belum ada alamat wallet: pelanggan tidak bisa membayar sampai kamu menambahkan alamat tempat kamu ingin dibayar.
+Add your wallet,Tambahkan wallet-mu
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Notifikasi pembayaran belum diatur: Blokbay tidak mengetahui alamat situs ini, jadi pembayaran baru dikonfirmasi saat pelanggan kembali."
+"Payment notifications go to another site (%s), not to this site.","Notifikasi pembayaran dikirim ke situs lain (%s), bukan ke situs ini."
+Payment notifications work: last event received on %s.,Notifikasi pembayaran berfungsi: event terakhir diterima pada %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Belum ada notifikasi pembayaran yang sampai ke situs ini. Kirim event uji dari dasbor Blokbay-mu lalu muat ulang halaman ini.
+Send a test event,Kirim event uji
+Last payment received: %1$s %2$s on %3$s.,Pembayaran terakhir diterima: %1$s %2$s pada %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Belum ada pembayaran diterima. Lakukan pembayaran uji sungguhan sebesar 1 USD dan lihat pembayaran itu tiba di wallet-mu.
+Status,Status
+Make a 1 USD test payment,Lakukan pembayaran uji 1 USD
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: pesanan ini tidak dibagi otomatis (%1). Seluruh pembayaran masuk ke wallet akun Blokbay kamu; bayar sendiri bagian-bagian ini: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: pembayaran tidak cocok dengan pesanan ini (jumlah atau wallet). Periksa di akun Blokbay kamu; pesanan tidak diubah.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: bagian dibayar dalam transaksi yang sama kepada: %1

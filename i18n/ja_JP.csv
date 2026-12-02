@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.",このモジュールは支払い方法「Crypto (Blokbay)」の Blokbay 接続を使います。アカウントの接続や再接続はそちらで一度行えば、すべてに適用されます。
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",支払い方法「Crypto (Blokbay)」で Blokbay アカウントを接続してください（ワンクリック）。このモジュールはそのキーを使います。
+Open the Blokbay payment settings,Blokbay の支払い設定を開く
 Crypto tickets and revenue split,暗号資産チケットと売上分配
 Crypto ticket split: %1,暗号資産チケットの分配: %1
 the wallet is not an EVM address (0x followed by 40 characters).,ウォレットが EVM アドレスではありません（0x の後に40文字）。
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,ウォレットが通貨の発行�
 the split was refused by Blokbay,Blokbay が分配を拒否しました
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself",受け付ける: 全額をメインウォレットへ。自分で支払う分は注文に記載
 Hide crypto payment for that cart,そのカートでは暗号資産決済を表示しない
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,保存されているシークレットキーを Blokbay が受け付けません（置き換えられたか、入力に誤りがあります）。支払いを作成できません。
+Connect again,再接続
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",現在 Blokbay に接続できないため、ステータスを表示できません。1 分後にこのページを再読み込みしてください。
+Connected: the API keys are valid.,接続済み：API キーは有効です。
+Wallet set: your customers can pay with %s.,ウォレット設定済み：お客様は %s で支払えます。
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,ウォレットアドレスが未設定です。受取先アドレスを追加するまで、お客様は支払えません。
+Add your wallet,ウォレットを追加
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",支払い通知が設定されていません。Blokbay がこのサイトのアドレスを把握していないため、支払いはお客様が戻ったときにのみ確認されます。
+"Payment notifications go to another site (%s), not to this site.",支払い通知はこのサイトではなく、別のサイト（%s）に送られています。
+Payment notifications work: last event received on %s.,支払い通知は正常です：最後のイベント受信日時 %s。
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,このサイトにはまだ支払い通知が届いていません。Blokbay ダッシュボードからテストイベントを送信し、このページを再読み込みしてください。
+Send a test event,テストイベントを送信
+Last payment received: %1$s %2$s on %3$s.,最後に受け取った支払い：%1$s %2$s（%3$s）。
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,まだ支払いを受け取っていません。1 USD の実際のテスト支払いを行い、ウォレットに届くのを確認してください。
+Status,ステータス
+Make a 1 USD test payment,1 USD のテスト支払いを行う
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets：この注文は自動では分配されません（%1）。支払いは全額 Blokbay アカウントのウォレットに入ります。以下の分配分はご自身で支払ってください：%2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets：支払いがこの注文と一致しません（金額またはウォレット）。Blokbay アカウントで確認してください。注文は変更されていません。
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: 同じトランザクションで持ち分を支払い済み: %1

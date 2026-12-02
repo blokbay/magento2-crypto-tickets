@@ -12,7 +12,7 @@ Package `blokbay/module-crypto-tickets`, module `Blokbay_Tickets`, license MIT (
 Composer: `composer require blokbay/module-crypto-tickets`, or copy this folder to `app/code/Blokbay/Tickets` (with `Blokbay/Payment` next to it). Then `bin/magento module:enable Blokbay_Tickets`, `setup:upgrade`, `setup:di:compile`, `cache:flush`.
 
 ## Configure
-1. Set up the payment method **Crypto (Blokbay)** (keys and webhook URL). The automatic split must be active on your Blokbay account.
+1. Connect your store in the payment method **Crypto (Blokbay)** with one click (**Connect with Blokbay**, or the wallet-only start; keys and webhook URL are set up for you, or paste them by hand under Advanced settings). The automatic split must be active on your Blokbay account.
 2. Stores > Configuration > Blokbay > **Crypto tickets and revenue split**: main wallet of the store (EVM address, checked with the EIP-55 checksum), its name, and what to do with an order that cannot be split (accept it as a normal payment, or hide crypto payment for that cart).
 3. Edit the ticket product, group **Blokbay Crypto Ticket Split**: *Event ticket* (counted in the summary), event name (products with the same event are added up), organizer name and wallet (empty = main wallet), partners, one per line: `Venue | 0xAbC... | 30`. Up to 6 partners; every wallet is checked (EIP-55, no duplicates), shares below 100% that add up to 100% at most; the organizer gets the rest.
 
@@ -23,4 +23,5 @@ Composer: `composer require blokbay/module-crypto-tickets`, or copy this folder 
 - Reports > Sales > **Crypto tickets and revenue split**: by event, tickets sold, orders, revenue and the part of each wallet, paid on payment or to pay yourself.
 
 ## Changelog
+- 1.1.0: Blokbay account status (keys, wallet, payment notifications, last payment) at the top of the settings, with a link to the "Crypto (Blokbay)" payment method where "Connect with Blokbay" (or the wallet-only start) is done once for the whole store; requires the Blokbay payment module 1.3.
 - 1.0.0: first version.

@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Ten moduł korzysta z połączenia z Blokbay metody płatności „Crypto (Blokbay)”: połącz lub ponownie połącz konto tam, raz dla wszystkich."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.",Połącz konto Blokbay w metodzie płatności „Crypto (Blokbay)” (jednym kliknięciem): ten moduł używa jej kluczy.
+Open the Blokbay payment settings,Otwórz ustawienia płatności Blokbay
 Crypto tickets and revenue split,Bilety w krypto i podział przychodu
 Crypto ticket split: %1,Podział biletów w krypto: %1
 the wallet is not an EVM address (0x followed by 40 characters).,portfel nie jest adresem EVM (0x i 40 znaków).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,portfel jest zablokowany przez emi
 the split was refused by Blokbay,Blokbay odrzucił podział
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Przyjmij: cała płatność na portfel główny, udziały do wypłaty ręcznie są podane w zamówieniu"
 Hide crypto payment for that cart,Ukryj płatność w krypto dla takiego koszyka
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay nie akceptuje zapisanego tajnego klucza (został zastąpiony lub błędnie wpisany): nie można tworzyć płatności.
+Connect again,Połącz ponownie
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Nie można teraz połączyć się z Blokbay, więc nie da się pokazać statusu. Odśwież tę stronę za minutę."
+Connected: the API keys are valid.,Połączono: klucze API są prawidłowe.
+Wallet set: your customers can pay with %s.,Portfel ustawiony: Twoi klienci mogą płacić w %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,"Brak adresu portfela: klienci nie mogą płacić, dopóki nie dodasz adresu, na który chcesz otrzymywać płatności."
+Add your wallet,Dodaj swój portfel
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Powiadomienia o płatnościach nie są ustawione: Blokbay nie zna adresu tej strony, więc płatności są potwierdzane dopiero, gdy klient wróci."
+"Payment notifications go to another site (%s), not to this site.","Powiadomienia o płatnościach trafiają na inną stronę (%s), nie na tę."
+Payment notifications work: last event received on %s.,Powiadomienia o płatnościach działają: ostatnie zdarzenie odebrano %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Na tę stronę nie dotarło jeszcze żadne powiadomienie o płatności. Wyślij zdarzenie testowe z panelu Blokbay i odśwież tę stronę.
+Send a test event,Wyślij zdarzenie testowe
+Last payment received: %1$s %2$s on %3$s.,"Ostatnia otrzymana płatność: %1$s %2$s, %3$s."
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,"Nie otrzymano jeszcze żadnej płatności. Zrób prawdziwą płatność testową na 1 USD i zobacz, jak trafia do Twojego portfela."
+Status,Status
+Make a 1 USD test payment,Zrób płatność testową na 1 USD
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: to zamówienie nie jest dzielone automatycznie (%1). Cała płatność trafia na portfel Twojego konta Blokbay; wypłać te części samodzielnie: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: płatność nie pasuje do tego zamówienia (kwota lub portfele). Sprawdź ją na swoim koncie Blokbay; zamówienie nie zostało zmienione.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: udziały wypłacone w tej samej transakcji: %1

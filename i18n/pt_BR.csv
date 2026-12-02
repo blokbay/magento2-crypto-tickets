@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","Este módulo usa a conexão com a Blokbay do método de pagamento ""Crypto (Blokbay)"": conecte ou reconecte sua conta lá, uma vez para todos."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","Conecte sua conta Blokbay no método de pagamento ""Crypto (Blokbay)"" (um clique): este módulo usa as chaves dele."
+Open the Blokbay payment settings,Abrir as configurações de pagamento da Blokbay
 Crypto tickets and revenue split,Ingressos em cripto e divisão da receita
 Crypto ticket split: %1,Divisão de ingressos em cripto: %1
 the wallet is not an EVM address (0x followed by 40 characters).,a carteira não é um endereço EVM (0x seguido de 40 caracteres).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,uma carteira está bloqueada pelo 
 the split was refused by Blokbay,a divisão foi recusada pela Blokbay
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Aceitar: pagamento integral à carteira principal, as partes a pagar por você ficam listadas no pedido"
 Hide crypto payment for that cart,Ocultar o pagamento em cripto para esse carrinho
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,O Blokbay não aceita a chave secreta salva (ela foi substituída ou digitada errado): não é possível criar pagamentos.
+Connect again,Conectar de novo
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.","Não foi possível acessar o Blokbay agora, então o status não pode ser exibido. Recarregue esta página em um minuto."
+Connected: the API keys are valid.,Conectado: as chaves API são válidas.
+Wallet set: your customers can pay with %s.,Wallet configurada: seus clientes podem pagar com %s.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,Ainda não há endereço de wallet: os clientes não podem pagar até você adicionar o endereço onde quer receber.
+Add your wallet,Adicionar sua wallet
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.","Os avisos de pagamento não estão configurados: o Blokbay não conhece o endereço deste site, então os pagamentos só são confirmados quando o cliente volta."
+"Payment notifications go to another site (%s), not to this site.","Os avisos de pagamento vão para outro site (%s), não para este."
+Payment notifications work: last event received on %s.,Os avisos de pagamento funcionam: último evento recebido em %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,Nenhum aviso de pagamento chegou a este site ainda. Envie um evento de teste pelo seu painel Blokbay e recarregue esta página.
+Send a test event,Enviar um evento de teste
+Last payment received: %1$s %2$s on %3$s.,Último pagamento recebido: %1$s %2$s em %3$s.
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,Nenhum pagamento recebido ainda. Faça um pagamento de teste real de 1 USD e veja-o chegar à sua wallet.
+Status,Status
+Make a 1 USD test payment,Fazer um pagamento de teste de 1 USD
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: este pedido não é dividido automaticamente (%1). O pagamento vai inteiro para a carteira da sua conta Blokbay; pague você estas partes: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: o pagamento não corresponde a este pedido (valor ou carteiras). Verifique na sua conta Blokbay; o pedido não foi alterado.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: cotas pagas na mesma transação para: %1

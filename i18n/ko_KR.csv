@@ -1,3 +1,6 @@
+"This module uses the Blokbay connection of the ""Crypto (Blokbay)"" payment method: connect or reconnect your account there, once for all.","이 모듈은 결제 수단 ""Crypto (Blokbay)""의 Blokbay 연결을 사용합니다. 계정은 그곳에서 한 번만 연결하거나 다시 연결하면 모든 모듈에 적용됩니다."
+"Connect your Blokbay account in the ""Crypto (Blokbay)"" payment method (one click): this module uses its keys.","결제 수단 ""Crypto (Blokbay)""에서 Blokbay 계정을 연결하세요(클릭 한 번). 이 모듈은 그 키를 사용합니다."
+Open the Blokbay payment settings,Blokbay 결제 설정 열기
 Crypto tickets and revenue split,암호화폐 티켓과 수익 분배
 Crypto ticket split: %1,암호화폐 티켓 분배: %1
 the wallet is not an EVM address (0x followed by 40 characters).,지갑이 EVM 주소가 아닙니다(0x 뒤에 40자).
@@ -22,6 +25,22 @@ a wallet is blocked by the issuer of the coin,코인 발행사가 지갑을 차�
 the split was refused by Blokbay,Blokbay가 분배를 거부했습니다
 "Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","수락: 기본 지갑으로 전액 결제, 직접 지급할 몫은 주문에 표시"
 Hide crypto payment for that cart,해당 장바구니에서는 암호화폐 결제 숨기기
+Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created.,Blokbay가 저장된 비밀 키를 받아들이지 않습니다(교체되었거나 잘못 입력됨). 결제를 만들 수 없습니다.
+Connect again,다시 연결
+"Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute.",지금은 Blokbay에 연결할 수 없어 상태를 표시할 수 없습니다. 1분 뒤에 이 페이지를 새로 고치세요.
+Connected: the API keys are valid.,연결됨: API 키가 유효합니다.
+Wallet set: your customers can pay with %s.,지갑 설정됨: 고객이 %s(으)로 결제할 수 있습니다.
+No wallet address yet: customers cannot pay until you add the address where you want to be paid.,아직 지갑 주소가 없습니다. 결제받을 주소를 추가하기 전에는 고객이 결제할 수 없습니다.
+Add your wallet,지갑 추가
+"Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back.",결제 알림이 설정되지 않았습니다. Blokbay가 이 사이트의 주소를 모르기 때문에 고객이 돌아올 때만 결제가 확인됩니다.
+"Payment notifications go to another site (%s), not to this site.",결제 알림이 이 사이트가 아닌 다른 사이트(%s)로 전송되고 있습니다.
+Payment notifications work: last event received on %s.,결제 알림이 정상 작동합니다. 마지막 이벤트 수신: %s.
+No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page.,아직 이 사이트에 도착한 결제 알림이 없습니다. Blokbay 대시보드에서 테스트 이벤트를 보내고 이 페이지를 새로 고치세요.
+Send a test event,테스트 이벤트 보내기
+Last payment received: %1$s %2$s on %3$s.,"마지막으로 받은 결제: %1$s %2$s, %3$s."
+No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet.,아직 받은 결제가 없습니다. 1 USD 실제 테스트 결제를 하고 지갑에 도착하는 것을 확인하세요.
+Status,상태
+Make a 1 USD test payment,1 USD 테스트 결제하기
 Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: 이 주문은 자동으로 분배되지 않습니다(%1). 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갑니다. 다음 몫은 직접 지급하세요: %2
 Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: 결제가 이 주문과 일치하지 않습니다(금액 또는 지갑). Blokbay 계정에서 확인하세요. 주문은 변경되지 않았습니다.
 Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: 같은 거래에서 지분이 지급됨: %1
