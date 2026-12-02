@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Blokbay_Tickets::report" title="Crypto tickets and revenue split" translate="title"
+             module="Blokbay_Tickets" sortOrder="90" parent="Magento_Reports::report_salesroot"
+             action="blokbaytickets/report/index" resource="Blokbay_Tickets::report"/>
+    </menu>
+</config>

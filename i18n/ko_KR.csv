@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,암호화폐 티켓과 수익 분배
+Crypto ticket split: %1,암호화폐 티켓 분배: %1
+the wallet is not an EVM address (0x followed by 40 characters).,지갑이 EVM 주소가 아닙니다(0x 뒤에 40자).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,지갑 주소에 오타가 있습니다(체크섬 오류). 지갑에서 다시 복사하세요.
+the zero address cannot receive funds.,제로 주소는 자금을 받을 수 없습니다.
+the wallet is missing.,지갑이 없습니다.
+the same wallet appears twice.,같은 지갑이 두 번 입력되었습니다.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","분배율은 0보다 크고 100보다 작은 퍼센트여야 하며, 소수점 둘째 자리까지 가능합니다."
+at most 6 partners per event.,이벤트당 파트너는 최대 6명입니다.
+The shares add up to more than 100%.,지분 합계가 100%를 넘습니다.
+Line %1: %2,%1행: %2
+Organizer: %1,주최자: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","기본 지갑이 올바른 EVM 주소가 아닙니다(0x 뒤 40자, 체크섬 포함)."
+"the rest, minus the 1% fee",나머지(1% 수수료 차감)
+automatic split is not active on your Blokbay account yet,Blokbay 계정에서 자동 분배가 아직 활성화되지 않았습니다
+the main wallet is not set in the settings,설정에 기본 지갑이 지정되지 않았습니다
+more than 7 wallets in one order,한 주문에 7개를 넘는 지갑
+the order is below 10 USD (or the equivalent),주문 금액이 10 USD(또는 상당액) 미만입니다
+a share is below 1 USD (or the equivalent),몫이 1 USD(또는 상당액) 미만입니다
+the whole order goes to one wallet that is not the main wallet,주문 전체가 메인 지갑이 아닌 하나의 지갑으로 갑니다
+a wallet is blocked by the issuer of the coin,코인 발행사가 지갑을 차단했습니다
+the split was refused by Blokbay,Blokbay가 분배를 거부했습니다
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","수락: 기본 지갑으로 전액 결제, 직접 지급할 몫은 주문에 표시"
+Hide crypto payment for that cart,해당 장바구니에서는 암호화폐 결제 숨기기
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: 이 주문은 자동으로 분배되지 않습니다(%1). 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갑니다. 다음 몫은 직접 지급하세요: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: 결제가 이 주문과 일치하지 않습니다(금액 또는 지갑). Blokbay 계정에서 확인하세요. 주문은 변경되지 않았습니다.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: 같은 거래에서 지분이 지급됨: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: 지갑으로 전액 결제됨. 다음 몫은 직접 지급하세요: %1
+Blokbay,Blokbay
+Revenue split,수익 분배
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","상품의 'Blokbay Crypto Ticket Split' 그룹에서 티켓 또는 이벤트별 지분을 설정하세요. 파트너 최대 6명과 주최자, 결제당 기본 지갑을 포함해 지갑 7개까지입니다. 각 지갑은 같은 블록체인 거래에서 동일한 1%를 뺀 지분을 받습니다. Blokbay는 자금을 보관하지 않습니다. 분배 결제는 EVM 네트워크의 USDC 또는 USDT로 이루어집니다. 결제에는 'Crypto (Blokbay)' 결제 수단의 키와 웹훅 URL이 사용됩니다."
+Enabled,사용
+Main wallet of the store (EVM),스토어 기본 지갑(EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","Blokbay 계정의 지갑(0x...). 주최자 지갑이 없을 때 주최자 몫과 배송비, 수수료를 받습니다."
+Name shown for the main wallet,기본 지갑 표시 이름
+When an order cannot be split automatically,주문을 자동으로 분배할 수 없을 때
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","예: 계정에서 분배가 아직 활성화되지 않음, 10 USD 미만 주문, 1 USD 미만의 몫, 한 장바구니에 7개를 넘는 지갑."
+Last 30 days,최근 30일
+Last 90 days,최근 90일
+Last 12 months,최근 12개월
+All,전체
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","이벤트 티켓으로 지정된 상품이 포함된 결제 완료 주문입니다. 지갑별 금액은 1% 수수료를 뺀 금액입니다. '결제 시 지급'은 같은 거래에서 분배로 송금된 금액이고, '직접 지급'은 분배되지 않은 주문의 몫입니다."
+No paid ticket orders in this period.,이 기간에 결제된 티켓 주문이 없습니다.
+Tickets sold: %1,판매된 티켓: %1
+Orders: %1,주문: %1
+Revenue: %1,매출: %1
+Recipient,수취인
+Wallet,지갑
+Paid on payment,결제 시 지급
+To pay yourself,직접 지급
+Main wallet,메인 지갑

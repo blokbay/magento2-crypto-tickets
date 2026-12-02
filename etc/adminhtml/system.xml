@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="blokbay" translate="label" sortOrder="400">
+            <label>Blokbay</label>
+        </tab>
+        <section id="blokbay_tickets" translate="label" sortOrder="30" showInDefault="1" showInWebsite="1"
+                 showInStore="0">
+            <label>Crypto tickets and revenue split</label>
+            <tab>blokbay</tab>
+            <resource>Blokbay_Tickets::config</resource>
+            <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1">
+                <label>Revenue split</label>
+                <comment>Set the shares of each ticket or event in the "Blokbay Crypto Ticket Split" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the "Crypto (Blokbay)" payment method.</comment>
+                <field id="active" translate="label" type="select" sortOrder="1" showInDefault="1" showInWebsite="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="main_wallet" translate="label comment" type="text" sortOrder="10" showInDefault="1"
+                       showInWebsite="1">
+                    <label>Main wallet of the store (EVM)</label>
+                    <comment>The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.</comment>
+                    <backend_model>Blokbay\Tickets\Model\Config\Backend\Wallet</backend_model>
+                </field>
+                <field id="main_name" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1">
+                    <label>Name shown for the main wallet</label>
+                </field>
+                <field id="fallback" translate="label comment" type="select" sortOrder="30" showInDefault="1"
+                       showInWebsite="1">
+                    <label>When an order cannot be split automatically</label>
+                    <source_model>Blokbay\Tickets\Model\Source\Fallback</source_model>
+                    <comment>For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

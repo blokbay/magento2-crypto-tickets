@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,Tiket kripto dan pembagian pendapatan
+Crypto ticket split: %1,Pembagian tiket kripto: %1
+the wallet is not an EVM address (0x followed by 40 characters).,wallet bukan alamat EVM (0x diikuti 40 karakter).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,wallet salah ketik (checksum salah): salin lagi dari wallet.
+the zero address cannot receive funds.,alamat nol tidak dapat menerima dana.
+the wallet is missing.,wallet belum diisi.
+the same wallet appears twice.,wallet yang sama muncul dua kali.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","bagian harus berupa persentase di atas 0 dan di bawah 100, dengan paling banyak 2 desimal."
+at most 6 partners per event.,maksimal 6 mitra per acara.
+The shares add up to more than 100%.,Jumlah bagian melebihi 100%.
+Line %1: %2,Baris %1: %2
+Organizer: %1,Penyelenggara: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","Wallet utama bukan alamat EVM yang valid (0x diikuti 40 karakter, termasuk checksum)."
+"the rest, minus the 1% fee","sisanya, dikurangi biaya 1%"
+automatic split is not active on your Blokbay account yet,pembagian otomatis belum aktif di akun Blokbay kamu
+the main wallet is not set in the settings,wallet utama belum diatur di pengaturan
+more than 7 wallets in one order,lebih dari 7 wallet dalam satu pesanan
+the order is below 10 USD (or the equivalent),pesanan di bawah 10 USD (atau setaranya)
+a share is below 1 USD (or the equivalent),ada bagian di bawah 1 USD (atau setaranya)
+the whole order goes to one wallet that is not the main wallet,seluruh pesanan masuk ke satu wallet yang bukan wallet utama
+a wallet is blocked by the issuer of the coin,sebuah wallet diblokir oleh penerbit koin
+the split was refused by Blokbay,pembagian ditolak oleh Blokbay
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Terima: pembayaran penuh ke wallet utama, bagian yang dibayar sendiri dicantumkan di pesanan"
+Hide crypto payment for that cart,Sembunyikan pembayaran kripto untuk keranjang itu
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: pesanan ini tidak dibagi otomatis (%1). Seluruh pembayaran masuk ke wallet akun Blokbay kamu; bayar sendiri bagian-bagian ini: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: pembayaran tidak cocok dengan pesanan ini (jumlah atau wallet). Periksa di akun Blokbay kamu; pesanan tidak diubah.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: bagian dibayar dalam transaksi yang sama kepada: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: dibayar penuh ke wallet Anda. Bayar sendiri bagian ini: %1
+Blokbay,Blokbay
+Revenue split,Pembagian pendapatan
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","Atur bagian setiap tiket atau acara di grup ""Blokbay Crypto Ticket Split"" pada produk: hingga 6 mitra dan penyelenggara, 7 wallet per pembayaran termasuk wallet utama. Setiap wallet menerima bagiannya dikurangi 1% yang sama, dalam transaksi blockchain yang sama: Blokbay tidak pernah menyimpan dana. Pembayaran terbagi dilakukan dalam USDC atau USDT di jaringan EVM. Pembayaran memakai kunci dan URL webhook metode pembayaran ""Crypto (Blokbay)""."
+Enabled,Aktif
+Main wallet of the store (EVM),Wallet utama toko (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","Wallet akun Blokbay Anda (0x...). Menerima bagian penyelenggara jika tidak ada wallet penyelenggara, serta ongkos kirim dan biaya."
+Name shown for the main wallet,Nama untuk wallet utama
+When an order cannot be split automatically,Jika pesanan tidak bisa dibagi otomatis
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","Misalnya: pembagian belum aktif di akun, pesanan di bawah 10 USD, bagian di bawah 1 USD, atau lebih dari 7 wallet dalam satu keranjang."
+Last 30 days,30 hari terakhir
+Last 90 days,90 hari terakhir
+Last 12 months,12 bulan terakhir
+All,Semua
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","Pesanan dibayar dengan produk yang ditandai sebagai tiket acara. Jumlah per wallet sudah dikurangi biaya 1%. ""Dibayar saat pembayaran"" dikirim oleh pembagian dalam transaksi yang sama; ""Dibayar sendiri"" untuk pesanan yang tidak dibagi."
+No paid ticket orders in this period.,Tidak ada pesanan tiket yang dibayar pada periode ini.
+Tickets sold: %1,Tiket terjual: %1
+Orders: %1,Pesanan: %1
+Revenue: %1,Pendapatan: %1
+Recipient,Penerima
+Wallet,Wallet
+Paid on payment,Dibayar saat pembayaran
+To pay yourself,Dibayar sendiri
+Main wallet,Wallet utama

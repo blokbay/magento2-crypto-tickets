@@ -1,0 +1,56 @@
+<?php
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+/** @var \Blokbay\Tickets\Block\Adminhtml\Report $block */
+/** @var \Magento\Framework\Escaper $escaper */
+$days = $block->getDays();
+$summary = $block->getSummary();
+$labels = [30 => __('Last 30 days'), 90 => __('Last 90 days'), 365 => __('Last 12 months'), 0 => __('All')];
+?>
+<p>
+    <?php foreach ($labels as $d => $label): ?>
+        <?php if ($d === $days): ?>
+            <strong><?= $escaper->escapeHtml($label) ?></strong>
+        <?php else: ?>
+            <a href="<?= $escaper->escapeUrl($block->periodUrl($d)) ?>"><?= $escaper->escapeHtml($label) ?></a>
+        <?php endif; ?>
+        &nbsp;
+    <?php endforeach; ?>
+</p>
+<p><?= $escaper->escapeHtml(__('Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. "Paid on payment" was sent by the split in the same transaction; "To pay yourself" belongs to orders that were not split.')) ?></p>
+<?php if (!$summary): ?>
+    <div class="message message-info"><?= $escaper->escapeHtml(__('No paid ticket orders in this period.')) ?></div>
+<?php endif; ?>
+<?php foreach ($summary as $currency => $events): ?>
+    <?php foreach ($events as $key => $e): ?>
+        <section class="admin__page-section blokbay-ticket-event" data-event="<?= $escaper->escapeHtmlAttr((string) $key) ?>">
+            <div class="admin__page-section-title"><strong class="title"><?= $escaper->escapeHtml($e['name']) ?></strong></div>
+            <p>
+                <?= $escaper->escapeHtml(__('Tickets sold: %1', (int) $e['qty'])) ?> &middot;
+                <?= $escaper->escapeHtml(__('Orders: %1', (int) $e['orders'])) ?> &middot;
+                <?= $escaper->escapeHtml(__('Revenue: %1', $block->money((int) $e['gross'], (string) $currency))) ?>
+            </p>
+            <table class="data-grid">
+                <thead>
+                <tr>
+                    <th class="data-grid-th"><?= $escaper->escapeHtml(__('Recipient')) ?></th>
+                    <th class="data-grid-th"><?= $escaper->escapeHtml(__('Wallet')) ?></th>
+                    <th class="data-grid-th"><?= $escaper->escapeHtml(__('Paid on payment')) ?></th>
+                    <th class="data-grid-th"><?= $escaper->escapeHtml(__('To pay yourself')) ?></th>
+                </tr>
+                </thead>
+                <tbody>
+                <?php foreach ($e['parts'] as $p): ?>
+                    <tr>
+                        <td><?= $escaper->escapeHtml($p['name'] !== '' ? $p['name'] : ($p['wallet'] === '' ? __('Main wallet') : '-')) ?></td>
+                        <td><code><?= $escaper->escapeHtml($p['wallet'] !== '' ? $p['wallet'] : __('Main wallet')) ?></code></td>
+                        <td><?= $escaper->escapeHtml($block->money((int) $p['auto'], (string) $currency)) ?></td>
+                        <td><?= $escaper->escapeHtml($block->money((int) $p['manual'], (string) $currency)) ?></td>
+                    </tr>
+                <?php endforeach; ?>
+                </tbody>
+            </table>
+        </section>
+    <?php endforeach; ?>
+<?php endforeach; ?>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Blokbay\Payment\Model\Api">
+        <plugin name="blokbay_tickets_split" type="Blokbay\Tickets\Plugin\ApiPlugin" sortOrder="30"/>
+    </type>
+    <type name="Blokbay\Payment\Model\Applier">
+        <plugin name="blokbay_tickets_check_recipients" type="Blokbay\Tickets\Plugin\ApplierPlugin" sortOrder="30"/>
+    </type>
+    <type name="Magento\Payment\Model\MethodList">
+        <plugin name="blokbay_tickets_refuse_unsplittable" type="Blokbay\Tickets\Plugin\MethodListPlugin"/>
+    </type>
+</config>

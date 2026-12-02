@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,Kripto biletler ve gelir paylaşımı
+Crypto ticket split: %1,Kripto bilet paylaşımı: %1
+the wallet is not an EVM address (0x followed by 40 characters).,cüzdan bir EVM adresi değil (0x ve ardından 40 karakter).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,cüzdanda yazım hatası var (hatalı sağlama toplamı): cüzdandan yeniden kopyalayın.
+the zero address cannot receive funds.,sıfır adresi para alamaz.
+the wallet is missing.,cüzdan eksik.
+the same wallet appears twice.,aynı cüzdan iki kez yazılmış.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","pay, 0'dan büyük ve 100'den küçük, en fazla 2 ondalıklı bir yüzde olmalı."
+at most 6 partners per event.,etkinlik başına en fazla 6 ortak.
+The shares add up to more than 100%.,Payların toplamı yüzde 100'ü aşıyor.
+Line %1: %2,Satır %1: %2
+Organizer: %1,Organizatör: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","Ana cüzdan geçerli bir EVM adresi değil (0x ve ardından 40 karakter, sağlama toplamı dahil)."
+"the rest, minus the 1% fee","kalan tutar, yüzde 1 ücret düşülerek"
+automatic split is not active on your Blokbay account yet,otomatik paylaşım Blokbay hesabında henüz etkin değil
+the main wallet is not set in the settings,ayarlarda ana cüzdan belirlenmemiş
+more than 7 wallets in one order,bir siparişte 7'den fazla cüzdan
+the order is below 10 USD (or the equivalent),sipariş 10 USD'nin (veya karşılığının) altında
+a share is below 1 USD (or the equivalent),bir pay 1 USD'nin (veya karşılığının) altında
+the whole order goes to one wallet that is not the main wallet,siparişin tamamı ana cüzdan olmayan tek bir cüzdana gidiyor
+a wallet is blocked by the issuer of the coin,bir cüzdan coin'in ihraççısı tarafından engellenmiş
+the split was refused by Blokbay,paylaşım Blokbay tarafından reddedildi
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Kabul et: tüm ödeme ana cüzdana, elle ödenecek paylar siparişte listelenir"
+Hide crypto payment for that cart,O sepette kripto ödemeyi gizle
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: bu sipariş otomatik paylaştırılmıyor (%1). Ödemenin tamamı Blokbay hesabının cüzdanına gider; bu payları kendin öde: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: ödeme bu siparişle eşleşmiyor (tutar veya cüzdanlar). Blokbay hesabında kontrol et; sipariş değiştirilmedi.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: paylar aynı işlemde ödendi: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: tamamı cüzdanınıza ödendi. Bu payları kendiniz ödeyin: %1
+Blokbay,Blokbay
+Revenue split,Gelir paylaşımı
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","Her biletin veya etkinliğin paylarını ürünün ""Blokbay Crypto Ticket Split"" grubunda belirleyin: en fazla 6 ortak ve organizatör, ödeme başına ana cüzdan dahil 7 cüzdan. Her cüzdan, aynı blokzincir işleminde aynı yüzde 1 düşülmüş payını alır: Blokbay paraları asla tutmaz. Bölünmüş ödemeler EVM ağlarında USDC veya USDT ile yapılır. Ödemeler ""Crypto (Blokbay)"" ödeme yönteminin anahtarlarını ve webhook URL'sini kullanır."
+Enabled,Etkin
+Main wallet of the store (EVM),Mağazanın ana cüzdanı (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","Blokbay hesabınızın cüzdanı (0x...). Organizatör cüzdanı yoksa organizatörün payını, kargo ve ücretleri alır."
+Name shown for the main wallet,Ana cüzdan için gösterilen ad
+When an order cannot be split automatically,Bir sipariş otomatik paylaştırılamadığında
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","Örneğin: paylaşım hesapta henüz etkin değil, 10 USD altında bir sipariş, 1 USD altında bir pay veya bir sepette 7'den fazla cüzdan."
+Last 30 days,Son 30 gün
+Last 90 days,Son 90 gün
+Last 12 months,Son 12 ay
+All,Tümü
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","Etkinlik bileti olarak işaretlenmiş ürünler içeren ödenmiş siparişler. Cüzdan başına tutarlar yüzde 1 ücret düşülmüş tutarlardır. ""Ödemede ödendi"" aynı işlemde paylaşımla gönderildi; ""Kendiniz ödeyin"" bölünmeyen siparişlere aittir."
+No paid ticket orders in this period.,Bu dönemde ödenmiş bilet siparişi yok.
+Tickets sold: %1,Satılan bilet: %1
+Orders: %1,Sipariş: %1
+Revenue: %1,Gelir: %1
+Recipient,Alıcı
+Wallet,Cüzdan
+Paid on payment,Ödemede ödendi
+To pay yourself,Kendiniz ödeyin
+Main wallet,Ana cüzdan

@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,暗号資産チケットと売上分配
+Crypto ticket split: %1,暗号資産チケットの分配: %1
+the wallet is not an EVM address (0x followed by 40 characters).,ウォレットが EVM アドレスではありません（0x の後に40文字）。
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,ウォレットに入力ミスがあります（チェックサムが不正）。ウォレットからもう一度コピーしてください。
+the zero address cannot receive funds.,ゼロアドレスは資金を受け取れません。
+the wallet is missing.,ウォレットがありません。
+the same wallet appears twice.,同じウォレットが 2 回入力されています。
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.",分配率は 0 より大きく 100 未満のパーセントで、小数点以下 2 桁までにしてください。
+at most 6 partners per event.,1つのイベントにつきパートナーは最大6人です。
+The shares add up to more than 100%.,持ち分の合計が100%を超えています。
+Line %1: %2,%1 行目: %2
+Organizer: %1,主催者: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).",メインウォレットが有効な EVM アドレスではありません（0x の後に40文字、チェックサムを含む）。
+"the rest, minus the 1% fee",残り（1%の手数料を差し引き）
+automatic split is not active on your Blokbay account yet,お使いの Blokbay アカウントでは自動分配がまだ有効になっていません
+the main wallet is not set in the settings,設定でメインウォレットが指定されていません
+more than 7 wallets in one order,1 つの注文に 7 つを超えるウォレット
+the order is below 10 USD (or the equivalent),注文が 10 USD（または相当額）未満です
+a share is below 1 USD (or the equivalent),分配分が 1 USD（または相当額）未満です
+the whole order goes to one wallet that is not the main wallet,注文全体がメインウォレットではない 1 つのウォレットに入ります
+a wallet is blocked by the issuer of the coin,ウォレットが通貨の発行元によって凍結されています
+the split was refused by Blokbay,Blokbay が分配を拒否しました
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself",受け付ける: 全額をメインウォレットへ。自分で支払う分は注文に記載
+Hide crypto payment for that cart,そのカートでは暗号資産決済を表示しない
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets：この注文は自動では分配されません（%1）。支払いは全額 Blokbay アカウントのウォレットに入ります。以下の分配分はご自身で支払ってください：%2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets：支払いがこの注文と一致しません（金額またはウォレット）。Blokbay アカウントで確認してください。注文は変更されていません。
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: 同じトランザクションで持ち分を支払い済み: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: 全額があなたのウォレットに支払われました。次の分はご自身でお支払いください: %1
+Blokbay,Blokbay
+Revenue split,売上の分配
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.",商品の「Blokbay Crypto Ticket Split」グループで、チケットまたはイベントごとの持ち分を設定します。パートナー最大6人と主催者、1回の支払いにつきメインを含め7ウォレットまで。各ウォレットは同じブロックチェーン取引の中で、同じ1%を差し引いた持ち分を受け取ります。Blokbay が資金を預かることはありません。分配支払いは EVM ネットワーク上の USDC または USDT で行われます。支払いには決済方法「Crypto (Blokbay)」のキーと Webhook URL を使います。
+Enabled,有効
+Main wallet of the store (EVM),ストアのメインウォレット（EVM）
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.",Blokbay アカウントのウォレット（0x...）。主催者のウォレットがない場合の主催者分、送料、手数料を受け取ります。
+Name shown for the main wallet,メインウォレットの表示名
+When an order cannot be split automatically,注文を自動で分配できない場合
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.",例：アカウントで分配がまだ有効でない、注文が 10 USD 未満、分配分が 1 USD 未満、1 つのカートに 7 つを超えるウォレット。
+Last 30 days,過去 30 日
+Last 90 days,過去 90 日
+Last 12 months,過去 12 か月
+All,すべて
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.",イベントチケットとして指定された商品を含む支払い済み注文。ウォレットごとの金額は1%の手数料を差し引いた額です。「支払い時に送金済み」は同じ取引で分配により送金されたもの、「自分で支払う」は分配されなかった注文の分です。
+No paid ticket orders in this period.,この期間に支払い済みのチケット注文はありません。
+Tickets sold: %1,販売枚数: %1
+Orders: %1,注文数: %1
+Revenue: %1,売上: %1
+Recipient,受取人
+Wallet,ウォレット
+Paid on payment,支払い時に送金済み
+To pay yourself,自分で支払う
+Main wallet,メインウォレット

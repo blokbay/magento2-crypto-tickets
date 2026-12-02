@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceContainer name="content">
+            <block class="Blokbay\Tickets\Block\Adminhtml\Report" name="blokbay.tickets.report"
+                   template="Blokbay_Tickets::report.phtml"/>
+        </referenceContainer>
+    </body>
+</page>

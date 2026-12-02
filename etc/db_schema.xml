@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="blokbay_ticket_plan" resource="default" engine="innodb"
+           comment="Blokbay revenue split plan of each order">
+        <column xsi:type="int" name="order_id" unsigned="true" nullable="false" comment="Order ID"/>
+        <column xsi:type="varchar" name="increment_id" length="50" nullable="false" default="" comment="Order number"/>
+        <column xsi:type="varchar" name="payment_id" length="64" nullable="false" default="" comment="Blokbay payment"/>
+        <column xsi:type="varchar" name="currency" length="3" nullable="false" default="USD" comment="Currency"/>
+        <column xsi:type="varchar" name="mode" length="10" nullable="false" default="single"
+                comment="split or single"/>
+        <column xsi:type="varchar" name="reason" length="40" nullable="false" default=""
+                comment="Why the order was not split"/>
+        <column xsi:type="mediumtext" name="plan" nullable="true" comment="Stored plan (JSON, public wallets only)"/>
+        <column xsi:type="int" name="paid_at" unsigned="true" nullable="false" default="0" comment="Paid (Unix time)"/>
+        <column xsi:type="timestamp" name="created_at" on_update="false" nullable="false" default="CURRENT_TIMESTAMP"
+                comment="Created"/>
+        <constraint xsi:type="primary" referenceId="PRIMARY">
+            <column name="order_id"/>
+        </constraint>
+        <index referenceId="BLOKBAY_TICKET_PLAN_PAID_AT" indexType="btree">
+            <column name="paid_at"/>
+        </index>
+    </table>
+</schema>

@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,加密货币门票与收入分成
+Crypto ticket split: %1,加密货币门票分成：%1
+the wallet is not an EVM address (0x followed by 40 characters).,钱包不是 EVM 地址（0x 后跟 40 个字符）。
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,钱包地址有输入错误（校验和不正确）：请从钱包重新复制。
+the zero address cannot receive funds.,零地址无法接收资金。
+the wallet is missing.,缺少钱包。
+the same wallet appears twice.,同一个钱包出现了两次。
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.",份额必须是大于 0、小于 100 的百分比，最多 2 位小数。
+at most 6 partners per event.,每个活动最多 6 个合作方。
+The shares add up to more than 100%.,份额合计超过 100%。
+Line %1: %2,第 %1 行：%2
+Organizer: %1,主办方：%1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).",主钱包不是有效的 EVM 地址（0x 后跟 40 个字符，含校验和）。
+"the rest, minus the 1% fee",剩余部分，扣除 1% 手续费
+automatic split is not active on your Blokbay account yet,你的 Blokbay 账户尚未开通自动分账
+the main wallet is not set in the settings,设置中未填写主钱包
+more than 7 wallets in one order,一个订单中超过 7 个钱包
+the order is below 10 USD (or the equivalent),订单低于 10 USD（或等值金额）
+a share is below 1 USD (or the equivalent),某份额低于 1 USD（或等值金额）
+the whole order goes to one wallet that is not the main wallet,整个订单只进入一个钱包，而它不是主钱包
+a wallet is blocked by the issuer of the coin,某个钱包被该币种的发行方冻结
+the split was refused by Blokbay,Blokbay 拒绝了分账
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself",接受：全额付至主钱包，需自行支付的部分列在订单中
+Hide crypto payment for that cart,对该购物车隐藏加密货币支付
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets：此订单未自动分账（%1）。款项全额进入你的 Blokbay 账户钱包；请自行支付以下份额：%2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets：该付款与此订单不符（金额或钱包）。请在你的 Blokbay 账户中核对；订单未作更改。
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets：已在同一笔交易中支付份额给：%1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets：已全额付至您的钱包。请自行支付以下部分：%1
+Blokbay,Blokbay
+Revenue split,收入分账
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.",在商品的“Blokbay Crypto Ticket Split”分组中设置每张门票或每个活动的份额：最多 6 个合作方加主办方，每笔付款最多 7 个钱包（含主钱包）。每个钱包在同一笔区块链交易中收到各自份额，并扣除相同的 1%：Blokbay 从不持有资金。分成付款使用 EVM 网络上的 USDC 或 USDT。付款使用“Crypto (Blokbay)”支付方式的密钥和 Webhook 地址。
+Enabled,启用
+Main wallet of the store (EVM),商店主钱包（EVM）
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.",您的 Blokbay 账户钱包（0x...）。未设置主办方钱包时，它接收主办方的部分，以及运费和手续费。
+Name shown for the main wallet,主钱包显示名称
+When an order cannot be split automatically,订单无法自动分账时
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.",例如：账户尚未开通分账、订单低于 10 USD、某份额低于 1 USD，或一个购物车中超过 7 个钱包。
+Last 30 days,最近 30 天
+Last 90 days,最近 90 天
+Last 12 months,最近 12 个月
+All,全部
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.",包含标记为活动门票商品的已付款订单。各钱包金额已扣除 1% 手续费。“付款时已支付”由分成在同一笔交易中发送；“需自行支付”属于未分成的订单。
+No paid ticket orders in this period.,此期间没有已付款的门票订单。
+Tickets sold: %1,已售门票：%1
+Orders: %1,订单：%1
+Revenue: %1,收入：%1
+Recipient,收款方
+Wallet,钱包
+Paid on payment,付款时已支付
+To pay yourself,需自行支付
+Main wallet,主钱包

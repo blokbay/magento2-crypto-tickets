@@ -1,0 +1,21 @@
+{
+    "blokbay_ticket_plan": {
+        "column": {
+            "order_id": true,
+            "increment_id": true,
+            "payment_id": true,
+            "currency": true,
+            "mode": true,
+            "reason": true,
+            "plan": true,
+            "paid_at": true,
+            "created_at": true
+        },
+        "index": {
+            "BLOKBAY_TICKET_PLAN_PAID_AT": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

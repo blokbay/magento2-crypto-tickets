@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,क्रिप्टो टिकट और आय का बँटवारा
+Crypto ticket split: %1,क्रिप्टो टिकट बँटवारा: %1
+the wallet is not an EVM address (0x followed by 40 characters).,वॉलेट EVM पता नहीं है (0x के बाद 40 अक्षर)।
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,वॉलेट में टाइपिंग की गलती है (गलत चेकसम): इसे वॉलेट से फिर से कॉपी करें।
+the zero address cannot receive funds.,शून्य पता धनराशि नहीं पा सकता।
+the wallet is missing.,वॉलेट नहीं है।
+the same wallet appears twice.,एक ही वॉलेट दो बार है।
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","हिस्सा 0 से ज़्यादा और 100 से कम प्रतिशत होना चाहिए, ज़्यादा से ज़्यादा 2 दशमलव तक।"
+at most 6 partners per event.,हर इवेंट में अधिकतम 6 साझेदार।
+The shares add up to more than 100%.,हिस्सों का योग 100% से अधिक है।
+Line %1: %2,पंक्ति %1: %2
+Organizer: %1,आयोजक: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","मुख्य वॉलेट मान्य EVM पता नहीं है (0x के बाद 40 अक्षर, चेकसम सहित)।"
+"the rest, minus the 1% fee","बाकी राशि, 1% शुल्क घटाकर"
+automatic split is not active on your Blokbay account yet,तुम्हारे Blokbay खाते पर अपने आप बँटवारा अभी चालू नहीं है
+the main wallet is not set in the settings,सेटिंग में मुख्य वॉलेट सेट नहीं है
+more than 7 wallets in one order,एक ऑर्डर में 7 से ज़्यादा वॉलेट
+the order is below 10 USD (or the equivalent),ऑर्डर 10 USD (या बराबर रकम) से कम है
+a share is below 1 USD (or the equivalent),कोई हिस्सा 1 USD (या बराबर रकम) से कम है
+the whole order goes to one wallet that is not the main wallet,पूरा ऑर्डर एक ही वॉलेट में जाता है जो मुख्य वॉलेट नहीं है
+a wallet is blocked by the issuer of the coin,कॉइन जारी करने वाले ने एक वॉलेट को ब्लॉक किया है
+the split was refused by Blokbay,Blokbay ने बँटवारा अस्वीकार किया
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","स्वीकार करें: पूरा भुगतान मुख्य वॉलेट में, खुद चुकाने वाले हिस्से ऑर्डर पर लिखे जाते हैं"
+Hide crypto payment for that cart,उस कार्ट के लिए क्रिप्टो भुगतान छिपाएँ
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: यह ऑर्डर अपने आप नहीं बाँटा गया (%1)। पूरा भुगतान तुम्हारे Blokbay खाते के वॉलेट में जाता है; ये हिस्से तुम खुद चुकाओ: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: भुगतान इस ऑर्डर से मेल नहीं खाता (रकम या वॉलेट)। इसे अपने Blokbay खाते में जाँचो; ऑर्डर में कोई बदलाव नहीं किया गया।
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: उसी लेन-देन में हिस्से चुकाए गए: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: पूरा भुगतान आपके वॉलेट में हुआ। ये हिस्से आप खुद चुकाएँ: %1
+Blokbay,Blokbay
+Revenue split,कमाई का बँटवारा
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","उत्पाद के ""Blokbay Crypto Ticket Split"" समूह में हर टिकट या इवेंट के हिस्से तय करें: अधिकतम 6 साझेदार और आयोजक, हर भुगतान में मुख्य वॉलेट सहित 7 वॉलेट। हर वॉलेट को उसी ब्लॉकचेन लेन-देन में अपना हिस्सा, उतना ही 1% घटाकर, मिलता है: Blokbay कभी धनराशि नहीं रखता। बँटे हुए भुगतान EVM नेटवर्क पर USDC या USDT में होते हैं। भुगतान ""Crypto (Blokbay)"" भुगतान तरीके की कुंजियाँ और वेबहुक URL इस्तेमाल करते हैं।"
+Enabled,सक्रिय
+Main wallet of the store (EVM),स्टोर का मुख्य वॉलेट (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","आपके Blokbay खाते का वॉलेट (0x...)। आयोजक का वॉलेट न होने पर यह आयोजक का हिस्सा, शिपिंग और शुल्क पाता है।"
+Name shown for the main wallet,मुख्य वॉलेट का दिखने वाला नाम
+When an order cannot be split automatically,जब कोई ऑर्डर अपने आप नहीं बाँटा जा सकता
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","जैसे: खाते पर बँटवारा अभी चालू नहीं, 10 USD से कम का ऑर्डर, 1 USD से कम का हिस्सा, या एक कार्ट में 7 से ज़्यादा वॉलेट।"
+Last 30 days,पिछले 30 दिन
+Last 90 days,पिछले 90 दिन
+Last 12 months,पिछले 12 महीने
+All,सब
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","इवेंट टिकट के रूप में चिह्नित उत्पादों वाले भुगतान किए गए ऑर्डर। हर वॉलेट की राशि 1% शुल्क घटाकर है। ""भुगतान के समय चुकाया"" उसी लेन-देन में बँटवारे से भेजा गया; ""खुद चुकाना"" उन ऑर्डर का है जो बँटे नहीं।"
+No paid ticket orders in this period.,इस अवधि में टिकट का कोई भुगतान किया गया ऑर्डर नहीं।
+Tickets sold: %1,बिके टिकट: %1
+Orders: %1,ऑर्डर: %1
+Revenue: %1,आय: %1
+Recipient,प्राप्तकर्ता
+Wallet,वॉलेट
+Paid on payment,भुगतान के समय चुकाया
+To pay yourself,खुद चुकाना
+Main wallet,मुख्य वॉलेट

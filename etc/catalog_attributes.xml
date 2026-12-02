@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright Blokbay. Licensed under the MIT License, see LICENSE.txt.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Catalog:etc/catalog_attributes.xsd">
+    <group name="quote_item">
+        <attribute name="blokbay_tk_ticket"/>
+        <attribute name="blokbay_tk_event"/>
+        <attribute name="blokbay_tk_org_name"/>
+        <attribute name="blokbay_tk_org_wallet"/>
+        <attribute name="blokbay_tk_partners"/>
+    </group>
+</config>

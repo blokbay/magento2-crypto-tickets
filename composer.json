@@ -1,0 +1,28 @@
+{
+    "name": "blokbay/module-crypto-tickets",
+    "description": "Blokbay Crypto Tickets and Revenue Split for Magento 2: sell event tickets in USDT or USDC and split each payment automatically between organizer, venue and partners (up to 7 wallets), paid straight to their wallets, 1% per payment.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "keywords": ["magento", "adobe commerce", "tickets", "events", "revenue split", "split payments", "crypto", "usdt", "usdc", "stablecoin", "blokbay"],
+    "homepage": "https://blokbay.com/crypto-payment-gateway",
+    "authors": [{ "name": "Blokbay", "email": "mail@blokbay.com", "homepage": "https://blokbay.com" }],
+    "support": { "email": "mail@blokbay.com", "docs": "https://blokbay.com/docs/api" },
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "blokbay/module-payment": "^1.2",
+        "magento/framework": "^103.0.6",
+        "magento/module-backend": "^102.0.6",
+        "magento/module-catalog": "^104.0.6",
+        "magento/module-config": "^101.2.6",
+        "magento/module-eav": "^102.1.6",
+        "magento/module-payment": "^100.4.6",
+        "magento/module-quote": "^101.2.6",
+        "magento/module-sales": "^103.0.6",
+        "magento/module-store": "^101.1.6"
+    },
+    "autoload": {
+        "files": ["registration.php"],
+        "psr-4": { "Blokbay\\Tickets\\": "" }
+    }
+}

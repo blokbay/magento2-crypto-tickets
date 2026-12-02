@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,Billets en crypto et partage des recettes
+Crypto ticket split: %1,Partage des billets en crypto : %1
+the wallet is not an EVM address (0x followed by 40 characters).,le wallet n'est pas une adresse EVM (0x suivi de 40 caractères).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,le wallet contient une faute de frappe (somme de contrôle erronée) : copiez-le à nouveau depuis le wallet.
+the zero address cannot receive funds.,l'adresse zéro ne peut pas recevoir de fonds.
+the wallet is missing.,le wallet manque.
+the same wallet appears twice.,le même wallet apparaît deux fois.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","la part doit être un pourcentage supérieur à 0 et inférieur à 100, avec 2 décimales au plus."
+at most 6 partners per event.,6 partenaires au maximum par événement.
+The shares add up to more than 100%.,Les parts dépassent 100 %.
+Line %1: %2,Ligne %1 : %2
+Organizer: %1,Organisateur : %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","Le wallet principal n'est pas une adresse EVM valide (0x suivi de 40 caractères, somme de contrôle comprise)."
+"the rest, minus the 1% fee","le reste, moins la commission de 1 %"
+automatic split is not active on your Blokbay account yet,le partage automatique n'est pas encore actif sur ton compte Blokbay
+the main wallet is not set in the settings,le wallet principal n'est pas défini dans les réglages
+more than 7 wallets in one order,plus de 7 wallets dans une commande
+the order is below 10 USD (or the equivalent),la commande est inférieure à 10 USD (ou l'équivalent)
+a share is below 1 USD (or the equivalent),une part est inférieure à 1 USD (ou l'équivalent)
+the whole order goes to one wallet that is not the main wallet,toute la commande va à un seul wallet qui n'est pas le wallet principal
+a wallet is blocked by the issuer of the coin,un wallet est bloqué par l'émetteur de la monnaie
+the split was refused by Blokbay,le partage a été refusé par Blokbay
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","L'accepter : paiement complet au wallet principal, les parts à payer vous-même sont listées sur la commande"
+Hide crypto payment for that cart,Masquer le paiement en crypto pour ce panier
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets : cette commande n'est pas partagée automatiquement (%1). Le paiement va en totalité sur le wallet de ton compte Blokbay ; paie toi-même ces parts : %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets : le paiement ne correspond pas à cette commande (montant ou wallets). Vérifie-le dans ton compte Blokbay ; la commande n'a pas été modifiée.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets : parts payées dans la même transaction à : %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets : payé en totalité sur votre wallet. Payez vous-même ces parts : %1
+Blokbay,Blokbay
+Revenue split,Partage de la recette
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","Définissez les parts de chaque billet ou événement dans le groupe « Blokbay Crypto Ticket Split » du produit : jusqu'à 6 partenaires et l'organisateur, 7 wallets par paiement, principal compris. Chaque wallet reçoit sa part moins le même 1 %, dans la même transaction sur la blockchain : Blokbay ne détient jamais les fonds. Les paiements partagés se font en USDC ou USDT sur des réseaux EVM. Les paiements utilisent les clés et l'URL de webhook du mode de paiement « Crypto (Blokbay) »."
+Enabled,Activé
+Main wallet of the store (EVM),Wallet principal de la boutique (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","Le wallet de votre compte Blokbay (0x...). Il reçoit la part de l'organisateur quand aucun wallet d'organisateur n'est défini, la livraison et les frais."
+Name shown for the main wallet,Nom affiché pour le wallet principal
+When an order cannot be split automatically,Quand une commande ne peut pas être partagée automatiquement
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","Par exemple : partage pas encore actif sur le compte, commande inférieure à 10 USD, part inférieure à 1 USD ou plus de 7 wallets dans un panier."
+Last 30 days,30 derniers jours
+Last 90 days,90 derniers jours
+Last 12 months,12 derniers mois
+All,Tout
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.",Commandes payées contenant des produits marqués comme billets d'événement. Les montants par wallet sont nets de la commission de 1 %. « Payé au paiement » a été envoyé par le partage dans la même transaction ; « À payer vous-même » concerne les commandes non partagées.
+No paid ticket orders in this period.,Aucune commande de billets payée sur cette période.
+Tickets sold: %1,Billets vendus : %1
+Orders: %1,Commandes : %1
+Revenue: %1,Recettes : %1
+Recipient,Destinataire
+Wallet,Wallet
+Paid on payment,Payé au paiement
+To pay yourself,À payer vous-même
+Main wallet,Wallet principal

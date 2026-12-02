@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,Crypto tickets and revenue split
+Crypto ticket split: %1,Crypto ticket split: %1
+the wallet is not an EVM address (0x followed by 40 characters).,the wallet is not an EVM address (0x followed by 40 characters).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,the wallet has a typing error (wrong checksum): copy it again from the wallet.
+the zero address cannot receive funds.,the zero address cannot receive funds.
+the wallet is missing.,the wallet is missing.
+the same wallet appears twice.,the same wallet appears twice.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","the share must be a percentage above 0 and below 100, with at most 2 decimals."
+at most 6 partners per event.,at most 6 partners per event.
+The shares add up to more than 100%.,The shares add up to more than 100%.
+Line %1: %2,Line %1: %2
+Organizer: %1,Organizer: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).","The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included)."
+"the rest, minus the 1% fee","the rest, minus the 1% fee"
+automatic split is not active on your Blokbay account yet,automatic split is not active on your Blokbay account yet
+the main wallet is not set in the settings,the main wallet is not set in the settings
+more than 7 wallets in one order,more than 7 wallets in one order
+the order is below 10 USD (or the equivalent),the order is below 10 USD (or the equivalent)
+a share is below 1 USD (or the equivalent),a share is below 1 USD (or the equivalent)
+the whole order goes to one wallet that is not the main wallet,the whole order goes to one wallet that is not the main wallet
+a wallet is blocked by the issuer of the coin,a wallet is blocked by the issuer of the coin
+the split was refused by Blokbay,the split was refused by Blokbay
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself"
+Hide crypto payment for that cart,Hide crypto payment for that cart
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: shares paid in the same transaction to: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1
+Blokbay,Blokbay
+Revenue split,Revenue split
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method."
+Enabled,Enabled
+Main wallet of the store (EVM),Main wallet of the store (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees."
+Name shown for the main wallet,Name shown for the main wallet
+When an order cannot be split automatically,When an order cannot be split automatically
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart."
+Last 30 days,Last 30 days
+Last 90 days,Last 90 days
+Last 12 months,Last 12 months
+All,All
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split."
+No paid ticket orders in this period.,No paid ticket orders in this period.
+Tickets sold: %1,Tickets sold: %1
+Orders: %1,Orders: %1
+Revenue: %1,Revenue: %1
+Recipient,Recipient
+Wallet,Wallet
+Paid on payment,Paid on payment
+To pay yourself,To pay yourself
+Main wallet,Main wallet

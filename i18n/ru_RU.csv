@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,Билеты за криптовалюту и раздел выручки
+Crypto ticket split: %1,Раздел выручки за билеты: %1
+the wallet is not an EVM address (0x followed by 40 characters).,кошелёк не является адресом EVM (0x и 40 символов).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,в кошельке опечатка (неверная контрольная сумма): скопируйте адрес из кошелька ещё раз.
+the zero address cannot receive funds.,нулевой адрес не может получать средства.
+the wallet is missing.,кошелёк не указан.
+the same wallet appears twice.,один и тот же кошелёк указан дважды.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.","доля должна быть процентом больше 0 и меньше 100, не более 2 знаков после запятой."
+at most 6 partners per event.,не более 6 партнёров на событие.
+The shares add up to more than 100%.,Сумма долей превышает 100%.
+Line %1: %2,Строка %1: %2
+Organizer: %1,Организатор: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).",Основной кошелёк не является корректным адресом EVM (0x и 40 символов с учётом контрольной суммы).
+"the rest, minus the 1% fee",остаток за вычетом комиссии 1%
+automatic split is not active on your Blokbay account yet,автоматическое разделение на твоём аккаунте Blokbay пока не включено
+the main wallet is not set in the settings,основной кошелёк не указан в настройках
+more than 7 wallets in one order,больше 7 кошельков в одном заказе
+the order is below 10 USD (or the equivalent),сумма заказа меньше 10 USD (или эквивалента)
+a share is below 1 USD (or the equivalent),доля меньше 1 USD (или эквивалента)
+the whole order goes to one wallet that is not the main wallet,"весь заказ идёт на один кошелёк, который не является основным"
+a wallet is blocked by the issuer of the coin,кошелёк заблокирован эмитентом монеты
+the split was refused by Blokbay,Blokbay отклонил разделение
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself","Принять: полная оплата на основной кошелёк, доли для ручной выплаты указаны в заказе"
+Hide crypto payment for that cart,Скрыть оплату криптовалютой для такой корзины
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: этот заказ не разделяется автоматически (%1). Платёж целиком поступает на кошелёк твоего аккаунта Blokbay; выплати эти доли сам: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: платёж не соответствует этому заказу (сумма или кошельки). Проверь его в аккаунте Blokbay; заказ не изменён.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: доли выплачены в той же транзакции: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: оплачено полностью на ваш кошелёк. Выплатите эти доли сами: %1
+Blokbay,Blokbay
+Revenue split,Разделение выручки
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","Задайте доли каждого билета или события в группе «Blokbay Crypto Ticket Split» товара: до 6 партнёров и организатор, 7 кошельков на платёж с учётом основного. Каждый кошелёк получает свою долю за вычетом одинаковых 1% в той же транзакции в блокчейне: Blokbay никогда не хранит средства. Разделённые платежи проводятся в USDC или USDT в сетях EVM. Платежи используют ключи и URL вебхука способа оплаты «Crypto (Blokbay)»."
+Enabled,Включено
+Main wallet of the store (EVM),Основной кошелёк магазина (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.","Кошелёк вашего аккаунта Blokbay (0x...). Он получает долю организатора, если кошелёк организатора не указан, а также доставку и сборы."
+Name shown for the main wallet,Отображаемое имя основного кошелька
+When an order cannot be split automatically,Если заказ нельзя разделить автоматически
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.","Например: разделение ещё не включено на аккаунте, заказ меньше 10 USD, доля меньше 1 USD или больше 7 кошельков в одной корзине."
+Last 30 days,Последние 30 дней
+Last 90 days,Последние 90 дней
+Last 12 months,Последние 12 месяцев
+All,Всё время
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","Оплаченные заказы с товарами, отмеченными как билеты на события. Суммы по кошелькам указаны за вычетом комиссии 1%. «Выплачено при оплате» отправлено разделом в той же транзакции; «Выплатить самому» относится к заказам без раздела."
+No paid ticket orders in this period.,За этот период нет оплаченных заказов билетов.
+Tickets sold: %1,Продано билетов: %1
+Orders: %1,Заказов: %1
+Revenue: %1,Выручка: %1
+Recipient,Получатель
+Wallet,Кошелёк
+Paid on payment,Выплачено при оплате
+To pay yourself,Выплатить самому
+Main wallet,Основной кошелёк

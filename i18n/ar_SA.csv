@@ -1,0 +1,51 @@
+Crypto tickets and revenue split,تذاكر بالعملات المشفرة وتقسيم الإيرادات
+Crypto ticket split: %1,تقسيم التذاكر بالعملات المشفرة: %1
+the wallet is not an EVM address (0x followed by 40 characters).,المحفظة ليست عنوان EVM (0x متبوعًا بـ 40 حرفًا).
+the wallet has a typing error (wrong checksum): copy it again from the wallet.,في المحفظة خطأ كتابي (مجموع تحقق خاطئ): انسخها مجددًا من المحفظة.
+the zero address cannot receive funds.,لا يمكن للعنوان الصفري استلام الأموال.
+the wallet is missing.,المحفظة غير موجودة.
+the same wallet appears twice.,المحفظة نفسها مكررة مرتين.
+"the share must be a percentage above 0 and below 100, with at most 2 decimals.",يجب أن تكون الحصة نسبة مئوية أكبر من 0 وأقل من 100، بمنزلتين عشريتين على الأكثر.
+at most 6 partners per event.,6 شركاء كحد أقصى لكل فعالية.
+The shares add up to more than 100%.,مجموع الحصص يتجاوز 100%.
+Line %1: %2,السطر %1: %2
+Organizer: %1,المنظم: %1
+"The main wallet is not a valid EVM address (0x followed by 40 characters, checksum included).",المحفظة الرئيسية ليست عنوان EVM صالحًا (0x متبوعًا بـ 40 حرفًا مع مجموع التحقق).
+"the rest, minus the 1% fee",الباقي، مطروحًا منه رسوم 1%
+automatic split is not active on your Blokbay account yet,التقسيم التلقائي غير مفعّل بعد في حسابك في Blokbay
+the main wallet is not set in the settings,لم تُضبط المحفظة الرئيسية في الإعدادات
+more than 7 wallets in one order,أكثر من 7 محافظ في طلب واحد
+the order is below 10 USD (or the equivalent),الطلب أقل من 10 USD (أو ما يعادلها)
+a share is below 1 USD (or the equivalent),إحدى الحصص أقل من 1 USD (أو ما يعادلها)
+the whole order goes to one wallet that is not the main wallet,الطلب كله يذهب إلى محفظة واحدة ليست المحفظة الرئيسية
+a wallet is blocked by the issuer of the coin,إحدى المحافظ محظورة من جهة إصدار العملة
+the split was refused by Blokbay,رفض Blokbay التقسيم
+"Accept it: full payment to the main wallet, the parts are listed on the order to pay yourself",قبوله: الدفع الكامل إلى المحفظة الرئيسية، والحصص التي تدفعها بنفسك مدرجة في الطلب
+Hide crypto payment for that cart,إخفاء الدفع بالعملات المشفرة لتلك السلة
+Blokbay Crypto Tickets: this order is not split automatically (%1). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2,Blokbay Crypto Tickets: لا يُقسَّم هذا الطلب تلقائيًا (%1). يذهب المبلغ كاملًا إلى محفظة حسابك في Blokbay؛ ادفع هذه الحصص بنفسك: %2
+Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed.,Blokbay Crypto Tickets: الدفعة لا تطابق هذا الطلب (المبلغ أو المحافظ). تحقق منها في حسابك في Blokbay؛ لم يُغيَّر الطلب.
+Blokbay Crypto Tickets: shares paid in the same transaction to: %1,Blokbay Crypto Tickets: دُفعت الحصص في المعاملة نفسها إلى: %1
+Blokbay Crypto Tickets: paid in full to your wallet. Pay these parts yourself: %1,Blokbay Crypto Tickets: دُفع المبلغ كاملًا إلى محفظتك. ادفع هذه الحصص بنفسك: %1
+Blokbay,Blokbay
+Revenue split,تقسيم الإيرادات
+"Set the shares of each ticket or event in the ""Blokbay Crypto Ticket Split"" group of the product: up to 6 partners and the organizer, 7 wallets per payment including the main one. Each wallet receives its share minus the same 1%, in the same blockchain transaction: Blokbay never holds the funds. Split payments are made in USDC or USDT on EVM networks. Payments use the keys and the webhook URL of the ""Crypto (Blokbay)"" payment method.","حدّد حصص كل تذكرة أو فعالية في مجموعة ""Blokbay Crypto Ticket Split"" في المنتج: حتى 6 شركاء والمنظم، و7 محافظ لكل دفعة بما فيها الرئيسية. تتلقى كل محفظة حصتها ناقص 1% نفسها، في معاملة البلوكشين نفسها: لا تحتفظ Blokbay بالأموال أبدًا. تتم المدفوعات المقسمة بعملة USDC أو USDT على شبكات EVM. تستخدم المدفوعات مفاتيح طريقة الدفع ""Crypto (Blokbay)"" ورابط الويب هوك الخاص بها."
+Enabled,مفعّل
+Main wallet of the store (EVM),المحفظة الرئيسية للمتجر (EVM)
+"The wallet of your Blokbay account (0x...). It receives the part of the organizer when no organizer wallet is set, shipping and fees.",محفظة حسابك في Blokbay (0x...). تتلقى حصة المنظم عند عدم وجود محفظة للمنظم، والشحن والرسوم.
+Name shown for the main wallet,الاسم المعروض للمحفظة الرئيسية
+When an order cannot be split automatically,عندما لا يمكن تقسيم الطلب تلقائيًا
+"For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart.",مثلًا: التقسيم غير مفعّل بعد في الحساب، أو طلب أقل من 10 USD، أو حصة أقل من 1 USD، أو أكثر من 7 محافظ في سلة واحدة.
+Last 30 days,آخر 30 يومًا
+Last 90 days,آخر 90 يومًا
+Last 12 months,آخر 12 شهرًا
+All,الكل
+"Paid orders with products marked as event tickets. Amounts per wallet are net of the 1% fee. ""Paid on payment"" was sent by the split in the same transaction; ""To pay yourself"" belongs to orders that were not split.","طلبات مدفوعة تحتوي منتجات محددة كتذاكر فعاليات. المبالغ لكل محفظة صافية بعد رسوم 1%. ""مدفوع عند الدفع"" أُرسل بالتقسيم في المعاملة نفسها؛ و""تدفعه بنفسك"" يخص الطلبات التي لم تُقسَّم."
+No paid ticket orders in this period.,لا توجد طلبات تذاكر مدفوعة في هذه الفترة.
+Tickets sold: %1,التذاكر المبيعة: %1
+Orders: %1,الطلبات: %1
+Revenue: %1,الإيرادات: %1
+Recipient,المستلم
+Wallet,المحفظة
+Paid on payment,مدفوع عند الدفع
+To pay yourself,تدفعه بنفسك
+Main wallet,المحفظة الرئيسية
